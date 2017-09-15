@@ -1,0 +1,1 @@
+I will need to build out proper examples of how to use the table styling, but I think it will really help to speed up our efforts in building flexible mobile first tables. The [style file is viewable here](https://github.com/sa-express-news/express-news-styleguide/blob/master/base/_tables.scss).
