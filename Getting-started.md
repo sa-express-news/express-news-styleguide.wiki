@@ -8,6 +8,6 @@ On its first iteration, the style files are broken into two folders – `base` a
 
 If installing via NPM, you can access the style files in your project's `.scss` files like this:
 ```css
-@import 'node_modules/newsapps-styles/init-helpers';
+@import 'node_modules/newsapps-styles/init-base';
 @import 'node_modules/newsapps-styles/theme/graphic';
 ```
