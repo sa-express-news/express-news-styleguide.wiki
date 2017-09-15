@@ -2,11 +2,11 @@
 
 ## Overview
 
-The goal of this style guide is to provide a flexible framework for all Data Team graphic projects. As well as acting as a reference through this wiki, the style guide repo provides hierarchal style files that can be installed via NPM and utilized as a boilerplate styling framework for your projects.
-
-Inspiration is pulled liberally from the [SF Chronicle](https://github.com/sfchronicle/newsapp-template) and [Texas Tribune](https://github.com/texastribune/newsapps-graphic-kit) news app templates.
+The goal of this style guide is to provide a flexible framework for all Data Team graphic projects. This wiki should act as a reference. However, the style guide repo also provides a suite of style files that can be installed via NPM and utilized as a boilerplate styling framework for your projects.
 
 This repo comes with versioning and is installable via [npm](https://www.npmjs.com/).
+
+Inspiration is pulled liberally from the [SF Chronicle](https://github.com/sfchronicle/newsapp-template) and [Texas Tribune](https://github.com/texastribune/newsapps-graphic-kit) news app templates.
 
 ## Installing the style files
 
